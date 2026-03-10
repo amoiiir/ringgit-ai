@@ -12,7 +12,7 @@ export interface CardRecommendation {
 
 export interface UserProfile {
   category: 'fresh_graduate' | 'benefit_seeker' | 'big_spender';
-  monthlyIncome: number;
+  monthlyIncome: string;
   spendingHabits: string[];
   primaryGoal: string;
 }

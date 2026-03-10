@@ -37,7 +37,7 @@ export async function getRecommendations(profile: UserProfile): Promise<CardReco
   `;
 
   const response = await ai.models.generateContent({
-    model: "gemini-3-flash-preview",
+    model: "gemini-2.5-flash",
     contents: prompt,
     config: {
       responseMimeType: "application/json",
@@ -79,7 +79,7 @@ export async function getJargonExplanation(query: string): Promise<string> {
   `;
 
   const response = await ai.models.generateContent({
-    model: "gemini-3-flash-preview",
+    model: "gemini-2.5-flash",
     contents: prompt,
   });
 

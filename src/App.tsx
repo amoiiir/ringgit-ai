@@ -37,7 +37,7 @@ export default function App() {
   const [loading, setLoading] = useState(false);
   const [profile, setProfile] = useState<UserProfile>({
     category: 'fresh_graduate',
-    monthlyIncome: 3000,
+    monthlyIncome: "3000",
     spendingHabits: [],
     primaryGoal: ''
   });
@@ -276,7 +276,7 @@ export default function App() {
                     <input 
                       type="number" 
                       value={profile.monthlyIncome}
-                      onChange={(e) => setProfile({ ...profile, monthlyIncome: Number(e.target.value) })}
+                      onChange={(e) => setProfile({ ...profile, monthlyIncome: String(e.target.value) })}
                       className="w-full pl-12 pr-4 py-4 bg-slate-50 border border-slate-200 rounded-xl focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500 outline-none transition-all text-xl font-semibold"
                       placeholder="e.g. 3000"
                     />
@@ -463,9 +463,6 @@ export default function App() {
                         >
                           View on RinggitPlus <ExternalLink className="w-4 h-4" />
                         </a>
-                        <button className="bg-slate-900 text-white px-6 py-2 rounded-xl text-sm font-medium hover:bg-slate-800 transition-all">
-                          Apply Now
-                        </button>
                       </div>
                     </div>
                   </motion.div>
